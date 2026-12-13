@@ -19,7 +19,7 @@ A rewrite of the 2018 prototype into a maintained package.
 - MIT license, contributing guide, security policy, code of conduct and CI.
 
 ### Changed
-- Solidity `^0.4.24` → `^0.8.24`; the package installs with Foundry or npm instead of a
+- Solidity `^0.4.24` → `^0.9.0` (the first breaking compiler release since 0.8; 0.8 projects cannot import these files); the package installs with Foundry or npm instead of a
   `github.com/...` import.
 - Callbacks go through the coordinator (`oracleCallback`) instead of the reporter calling the
   consumer's `__callback` directly, so consumers can verify where an answer came from.
