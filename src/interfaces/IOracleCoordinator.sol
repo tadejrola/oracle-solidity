@@ -18,9 +18,7 @@ interface IOracleCoordinator {
     /// @notice Emitted when a reporter answers a request.
     /// @param success Whether the reporter could fetch and read the value (false: `result` holds an error message).
     /// @param callbackSucceeded Whether the consumer's callback ran without reverting.
-    event Fulfilled(
-        bytes32 indexed requestId, address indexed reporter, bool success, bool callbackSucceeded
-    );
+    event Fulfilled(bytes32 indexed requestId, address indexed reporter, bool success, bool callbackSucceeded);
 
     event ReporterUpdated(address indexed reporter, bool allowed);
     event OwnershipTransferStarted(address indexed previousOwner, address indexed newOwner);

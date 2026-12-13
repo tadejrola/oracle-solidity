@@ -5,9 +5,7 @@ import {Test} from "forge-std/Test.sol";
 import {OracleCoordinator} from "../src/OracleCoordinator.sol";
 import {OracleConsumer} from "../src/OracleConsumer.sol";
 import {IOracleCoordinator} from "../src/interfaces/IOracleCoordinator.sol";
-import {
-    RecordingConsumer, RevertingConsumer, ReturnBombConsumer, GasMeterConsumer
-} from "./mocks/MockConsumers.sol";
+import {RecordingConsumer, RevertingConsumer, ReturnBombConsumer, GasMeterConsumer} from "./mocks/MockConsumers.sol";
 import {PriceConsumer} from "../examples/PriceConsumer.sol";
 
 contract OracleCoordinatorTest is Test {
