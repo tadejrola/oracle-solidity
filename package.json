@@ -1,0 +1,20 @@
+{
+  "name": "oracle-solidity",
+  "version": "1.0.0",
+  "description": "A minimal request/response oracle that brings any HTTP JSON value on-chain. Solidity contracts + reference reporter node.",
+  "license": "MIT",
+  "author": "Tadej Rola",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tadejrola/oracle-solidity.git"
+  },
+  "homepage": "https://github.com/tadejrola/oracle-solidity#readme",
+  "bugs": "https://github.com/tadejrola/oracle-solidity/issues",
+  "keywords": ["solidity", "ethereum", "oracle", "evm", "smart-contracts", "foundry", "json", "api"],
+  "files": [
+    "src/**/*.sol",
+    "examples/**/*.sol",
+    "LICENSE",
+    "README.md"
+  ]
+}
