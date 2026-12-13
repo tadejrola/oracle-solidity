@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/tadejrola/oracle-solidity/actions/workflows/ci.yml/badge.svg)](https://github.com/tadejrola/oracle-solidity/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Solidity ^0.8.24](https://img.shields.io/badge/solidity-%5E0.8.24-363636.svg)](https://soliditylang.org)
+[![Solidity ^0.9.0](https://img.shields.io/badge/solidity-%5E0.9.0-363636.svg)](https://soliditylang.org)
 
 **Bring any HTTP JSON value into a smart contract with a single request.** Your contract asks for
 *"this URL, this field"*, and a reporter node fetches it and calls your contract back with the value.
@@ -68,6 +68,9 @@ Guarantees the coordinator enforces:
 
 ## Install
 
+Requires **Solidity 0.9** (`pragma solidity ^0.9.0`) and a toolchain that can fetch solc 0.9.0,
+such as any recent Foundry or Hardhat.
+
 **Foundry**
 
 ```sh
@@ -97,7 +100,7 @@ Inherit `OracleConsumer`, call `_requestData(url, path)` and override `_onOracle
 
 ```solidity
 // SPDX-License-Identifier: MIT
-pragma solidity ^0.8.24;
+pragma solidity ^0.9.0;
 
 import {OracleConsumer} from "oracle-solidity/src/OracleConsumer.sol";
 import {IOracleCoordinator} from "oracle-solidity/src/interfaces/IOracleCoordinator.sol";
@@ -204,7 +207,7 @@ Ideas that fit the project's "small and readable" goal, and where contributions 
 ## History
 
 This project started in 2018 as a Ropsten-only prototype with hard-coded addresses. Version 1.0 is
-a full rewrite for Solidity 0.8 that keeps the original idea of URL plus JSON path. The old
+a full rewrite for Solidity 0.9 that keeps the original idea of URL plus JSON path. The old
 contracts remain in git history up to commit `2f02283`. See [CHANGELOG.md](CHANGELOG.md).
 
 ## Contributing
